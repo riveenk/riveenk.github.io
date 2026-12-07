@@ -155,6 +155,28 @@
         },
         "listItems": [
             {
+                "id": "stgsofprfctn",
+                "title": "Stages of Purification",
+                "subtitle": "01 December, 2026 | Published in <a href='https://thecreatormagazine.co.uk/'>The Creator Magazine</a> (<a href='#'>10th Edition</a>)",
+                "smallStory": "",
+                "imgSrc": "",
+                "imgDetails": {
+                    "author": "",
+                    "source": "",
+                    "sourceLink": "",
+                    "altText": ""
+                },
+                "blurb": "You are laying alone in an empty field when the stars come alive. The seven sisters step down from the heavens to guide you through the stages of purification. But the path is not without a cost.",
+                "link": "/page.html?id=stgsofprfctn",
+                "linkText": "Read More",
+                "twTags": [],
+                "generalTags": [
+                    "Poetry",
+                    "Unsettling",
+                    "Visions"
+                ]
+            },
+            {
                 "id": "blackhole",
                 "title": "Black Hole",
                 "subtitle": "15 July, 2026",
@@ -174,7 +196,7 @@
                     "Isolation"
                 ],
                 "generalTags": [
-                    "Poetry",
+                    "Prose",
                     "Mental Health",
                     "Grief"
                 ]
